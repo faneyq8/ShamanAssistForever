@@ -32,4 +32,4 @@ Customizable Shaman alerts for **World of Warcraft: Forever 1.60.1**.
 - Interface 16001
 - Enhancement, Elemental, and Restoration
 
-This project is currently available as a beta.
+This project is available as a stable release.
